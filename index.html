@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Sales Prediction Model</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+            margin: 40px;
+        }
+
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0px 0px 10px gray;
+        }
+
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+        }
+
+        h2 {
+            color: #34495e;
+            margin-top: 30px;
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            margin-top: 20px;
+        }
+
+        table,
+        th,
+        td {
+            border: 1px solid black;
+        }
+
+        th {
+            background-color: #e6e6e6;
+        }
+
+        th,
+        td {
+            padding: 10px;
+            text-align: center;
+        }
+
+        img {
+            width: 700px;
+            max-width: 100%;
+            border-radius: 10px;
+            margin-top: 20px;
+            border: 2px solid #ddd;
+        }
+
+        ul li,
+        ol li {
+            margin: 8px 0;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Sales Prediction Model</h1>
+
+        <h2>Objective</h2>
+
+        <p>
+            Build a Sales Prediction Model using Linear Regression
+            to predict future sales using historical data.
+        </p>
+
+        <h2>Dataset Used</h2>
+
+        <table>
+            <tr>
+                <th>Month</th>
+                <th>Marketing Spend</th>
+                <th>Employees</th>
+                <th>Previous Sales</th>
+                <th>Sales</th>
+            </tr>
+
+            <tr>
+                <td>Jan</td>
+                <td>10000</td>
+                <td>10</td>
+                <td>20000</td>
+                <td>25000</td>
+            </tr>
+
+            <tr>
+                <td>Feb</td>
+                <td>12000</td>
+                <td>11</td>
+                <td>22000</td>
+                <td>27000</td>
+            </tr>
+
+            <tr>
+                <td>Mar</td>
+                <td>15000</td>
+                <td>12</td>
+                <td>25000</td>
+                <td>30000</td>
+            </tr>
+
+            <tr>
+                <td>Apr</td>
+                <td>17000</td>
+                <td>12</td>
+                <td>28000</td>
+                <td>33000</td>
+            </tr>
+
+            <tr>
+                <td>May</td>
+                <td>20000</td>
+                <td>13</td>
+                <td>30000</td>
+                <td>36000</td>
+            </tr>
+        </table>
+
+        <h2>Dataset Summary</h2>
+
+        <ul>
+            <li>Total Records: 12</li>
+            <li>Features Used: Marketing Spend, Employees, Previous Sales</li>
+            <li>Target Variable: Sales</li>
+        </ul>
+
+        <h2>Model Used</h2>
+
+        <p>
+            Linear Regression
+        </p>
+
+        <h2>Project Workflow</h2>
+
+        <ol>
+            <li>Dataset collected</li>
+            <li>Data preprocessing completed</li>
+            <li>Linear Regression model trained</li>
+            <li>Sales prediction performed</li>
+            <li>Model evaluated using R² Score and MAE</li>
+        </ol>
+
+        <h2>Prediction Graph</h2>
+
+        <img src="prediction_graph.png" alt="Prediction Graph">
+
+        <h2>Model Performance</h2>
+
+        <table>
+            <tr>
+                <th>Metric</th>
+                <th>Value</th>
+            </tr>
+
+            <tr>
+                <td>R² Score</td>
+                <td>0.99</td>
+            </tr>
+
+            <tr>
+                <td>MAE</td>
+                <td>759.75</td>
+            </tr>
+        </table>
+
+        <h2>Conclusion</h2>
+
+        <p>
+            The Sales Prediction Model successfully predicts
+            future sales using historical data. Linear Regression
+            was applied to forecast sales and evaluate prediction
+            accuracy using R² Score and MAE.
+        </p>
+
+    </div>
+
+</body>
+
+</html>
